@@ -3,6 +3,9 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 import sys
 
+
+print("ELSFA7-110")
+
 def is_broken_link(url):
     try:
         response = requests.head(url, timeout=5, allow_redirects=True)
